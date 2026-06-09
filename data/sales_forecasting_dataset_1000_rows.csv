@@ -1,0 +1,1001 @@
+Date,Product,Category,Region,Units_Sold,Price_Per_Unit,Revenue
+2024-04-12,Soap,Personal Care,North,34,35,1190
+2024-04-16,Shampoo,Personal Care,North,122,120,14640
+2024-05-01,Biscuits,Snacks,East,94,20,1880
+2025-04-03,Shampoo,Personal Care,West,123,120,14760
+2025-10-25,Biscuits,Snacks,South,97,20,1940
+2024-12-09,Soap,Personal Care,South,76,35,2660
+2025-01-20,Soap,Personal Care,North,180,35,6300
+2025-04-04,Oil,Groceries,South,108,150,16200
+2025-07-14,Biscuits,Snacks,East,189,20,3780
+2025-04-20,Soap,Personal Care,West,34,35,1190
+2024-07-08,Tea,Beverages,East,209,80,16720
+2025-07-16,Soap,Personal Care,East,83,35,2905
+2025-05-19,Biscuits,Snacks,North,70,20,1400
+2025-10-08,Shampoo,Personal Care,North,251,120,30120
+2024-09-30,Soap,Personal Care,North,79,35,2765
+2024-01-14,Oil,Groceries,South,28,150,4200
+2024-12-11,Shampoo,Personal Care,South,139,120,16680
+2024-04-01,Soap,Personal Care,East,191,35,6685
+2025-05-23,Biscuits,Snacks,South,100,20,2000
+2025-07-15,Soap,Personal Care,South,153,35,5355
+2025-07-19,Oil,Groceries,West,73,150,10950
+2025-04-21,Oil,Groceries,South,63,150,9450
+2024-06-10,Oil,Groceries,South,247,150,37050
+2024-09-26,Tea,Beverages,East,209,80,16720
+2024-10-22,Shampoo,Personal Care,West,136,120,16320
+2024-02-22,Oil,Groceries,North,207,150,31050
+2025-01-14,Shampoo,Personal Care,North,176,120,21120
+2024-01-15,Shampoo,Personal Care,North,108,120,12960
+2025-06-04,Rice,Groceries,West,155,50,7750
+2025-04-16,Biscuits,Snacks,East,100,20,2000
+2025-01-26,Biscuits,Snacks,East,52,20,1040
+2025-01-13,Shampoo,Personal Care,South,60,120,7200
+2024-01-28,Rice,Groceries,West,31,50,1550
+2024-02-02,Tea,Beverages,West,56,80,4480
+2024-04-08,Soap,Personal Care,West,233,35,8155
+2025-06-30,Rice,Groceries,East,120,50,6000
+2025-04-06,Biscuits,Snacks,North,24,20,480
+2024-08-05,Tea,Beverages,East,46,80,3680
+2025-01-27,Oil,Groceries,South,143,150,21450
+2025-04-05,Biscuits,Snacks,East,115,20,2300
+2024-08-28,Soap,Personal Care,North,115,35,4025
+2025-04-29,Shampoo,Personal Care,East,190,120,22800
+2025-06-24,Soap,Personal Care,North,179,35,6265
+2025-11-29,Biscuits,Snacks,South,63,20,1260
+2025-07-31,Oil,Groceries,North,81,150,12150
+2025-10-07,Soap,Personal Care,West,171,35,5985
+2025-07-09,Soap,Personal Care,South,209,35,7315
+2024-11-26,Oil,Groceries,East,149,150,22350
+2025-04-17,Tea,Beverages,North,148,80,11840
+2025-01-11,Biscuits,Snacks,South,140,20,2800
+2025-09-19,Shampoo,Personal Care,North,22,120,2640
+2024-12-24,Tea,Beverages,West,234,80,18720
+2025-10-10,Tea,Beverages,North,329,80,26320
+2024-08-21,Soap,Personal Care,West,226,35,7910
+2025-01-08,Rice,Groceries,West,132,50,6600
+2025-05-11,Oil,Groceries,West,31,150,4650
+2025-05-24,Oil,Groceries,East,132,150,19800
+2025-09-04,Rice,Groceries,West,100,50,5000
+2025-11-29,Rice,Groceries,South,201,50,10050
+2024-08-07,Tea,Beverages,East,248,80,19840
+2024-08-12,Rice,Groceries,East,145,50,7250
+2024-05-09,Shampoo,Personal Care,West,237,120,28440
+2025-11-02,Tea,Beverages,West,117,80,9360
+2025-03-14,Biscuits,Snacks,West,142,20,2840
+2025-02-04,Tea,Beverages,West,88,80,7040
+2025-09-01,Tea,Beverages,South,158,80,12640
+2025-05-25,Rice,Groceries,North,143,50,7150
+2024-07-05,Tea,Beverages,West,112,80,8960
+2025-10-21,Soap,Personal Care,East,247,35,8645
+2025-02-06,Oil,Groceries,East,166,150,24900
+2024-05-27,Soap,Personal Care,North,180,35,6300
+2025-10-01,Oil,Groceries,West,199,150,29850
+2025-04-17,Oil,Groceries,East,178,150,26700
+2024-10-24,Biscuits,Snacks,East,220,20,4400
+2024-12-11,Rice,Groceries,West,106,50,5300
+2024-01-02,Rice,Groceries,West,159,50,7950
+2025-03-28,Shampoo,Personal Care,West,28,120,3360
+2024-08-20,Biscuits,Snacks,East,67,20,1340
+2024-07-26,Biscuits,Snacks,West,171,20,3420
+2024-02-23,Rice,Groceries,West,135,50,6750
+2025-08-09,Rice,Groceries,West,183,50,9150
+2025-02-25,Soap,Personal Care,South,246,35,8610
+2024-04-21,Tea,Beverages,North,118,80,9440
+2024-06-01,Shampoo,Personal Care,South,147,120,17640
+2024-12-03,Oil,Groceries,South,245,150,36750
+2025-12-20,Shampoo,Personal Care,North,333,120,39960
+2024-06-09,Soap,Personal Care,North,161,35,5635
+2024-10-03,Soap,Personal Care,West,198,35,6930
+2025-01-26,Biscuits,Snacks,North,147,20,2940
+2024-02-02,Soap,Personal Care,East,134,35,4690
+2025-04-14,Tea,Beverages,South,177,80,14160
+2024-02-07,Tea,Beverages,North,70,80,5600
+2025-03-13,Biscuits,Snacks,East,245,20,4900
+2024-10-03,Tea,Beverages,North,63,80,5040
+2025-04-25,Shampoo,Personal Care,West,80,120,9600
+2025-10-20,Soap,Personal Care,East,284,35,9940
+2024-02-18,Rice,Groceries,West,239,50,11950
+2024-06-06,Shampoo,Personal Care,South,136,120,16320
+2025-06-01,Biscuits,Snacks,West,56,20,1120
+2024-10-06,Shampoo,Personal Care,North,87,120,10440
+2024-06-29,Biscuits,Snacks,West,244,20,4880
+2024-04-25,Shampoo,Personal Care,North,179,120,21480
+2024-06-09,Biscuits,Snacks,West,37,20,740
+2025-07-19,Oil,Groceries,East,123,150,18450
+2025-11-16,Oil,Groceries,West,261,150,39150
+2025-10-24,Oil,Groceries,East,234,150,35100
+2025-05-04,Oil,Groceries,South,36,150,5400
+2024-04-13,Rice,Groceries,North,62,50,3100
+2024-09-02,Shampoo,Personal Care,South,45,120,5400
+2025-02-11,Shampoo,Personal Care,West,154,120,18480
+2024-02-05,Shampoo,Personal Care,West,84,120,10080
+2025-05-26,Tea,Beverages,West,161,80,12880
+2025-04-15,Soap,Personal Care,South,85,35,2975
+2025-12-27,Tea,Beverages,East,232,80,18560
+2025-11-28,Tea,Beverages,North,228,80,18240
+2024-11-09,Oil,Groceries,South,91,150,13650
+2025-11-22,Oil,Groceries,South,45,150,6750
+2024-02-23,Biscuits,Snacks,West,120,20,2400
+2024-09-20,Shampoo,Personal Care,West,127,120,15240
+2024-01-05,Soap,Personal Care,South,128,35,4480
+2024-12-15,Biscuits,Snacks,East,252,20,5040
+2025-10-17,Shampoo,Personal Care,South,193,120,23160
+2024-04-15,Tea,Beverages,East,164,80,13120
+2024-04-29,Biscuits,Snacks,West,77,20,1540
+2024-12-11,Shampoo,Personal Care,South,183,120,21960
+2024-05-06,Rice,Groceries,West,148,50,7400
+2024-02-27,Oil,Groceries,North,53,150,7950
+2024-04-05,Tea,Beverages,South,67,80,5360
+2025-08-23,Shampoo,Personal Care,North,148,120,17760
+2024-09-28,Shampoo,Personal Care,East,211,120,25320
+2025-03-22,Shampoo,Personal Care,South,112,120,13440
+2024-09-03,Biscuits,Snacks,West,173,20,3460
+2025-10-17,Biscuits,Snacks,North,141,20,2820
+2025-11-27,Shampoo,Personal Care,South,322,120,38640
+2024-03-09,Rice,Groceries,South,209,50,10450
+2025-03-28,Soap,Personal Care,West,237,35,8295
+2025-04-18,Shampoo,Personal Care,East,119,120,14280
+2024-10-15,Tea,Beverages,South,162,80,12960
+2024-01-23,Oil,Groceries,South,88,150,13200
+2024-04-09,Oil,Groceries,West,242,150,36300
+2025-10-20,Oil,Groceries,West,27,150,4050
+2024-11-20,Shampoo,Personal Care,West,47,120,5640
+2024-12-01,Oil,Groceries,North,322,150,48300
+2024-06-08,Biscuits,Snacks,West,171,20,3420
+2025-11-20,Biscuits,Snacks,West,70,20,1400
+2025-11-21,Biscuits,Snacks,North,41,20,820
+2025-07-30,Rice,Groceries,West,93,50,4650
+2024-02-12,Soap,Personal Care,North,160,35,5600
+2024-01-12,Tea,Beverages,South,54,80,4320
+2025-12-27,Rice,Groceries,South,36,50,1800
+2025-08-27,Oil,Groceries,South,109,150,16350
+2025-02-21,Biscuits,Snacks,North,154,20,3080
+2024-07-14,Oil,Groceries,North,133,150,19950
+2025-05-07,Biscuits,Snacks,North,139,20,2780
+2025-02-23,Rice,Groceries,North,183,50,9150
+2025-01-28,Shampoo,Personal Care,North,171,120,20520
+2024-07-10,Biscuits,Snacks,North,118,20,2360
+2025-07-01,Oil,Groceries,North,115,150,17250
+2025-10-25,Tea,Beverages,West,75,80,6000
+2025-01-03,Shampoo,Personal Care,East,236,120,28320
+2024-09-29,Rice,Groceries,South,103,50,5150
+2025-12-29,Tea,Beverages,North,278,80,22240
+2024-01-19,Rice,Groceries,West,159,50,7950
+2025-03-20,Rice,Groceries,East,95,50,4750
+2024-09-21,Soap,Personal Care,South,242,35,8470
+2025-01-18,Soap,Personal Care,East,130,35,4550
+2024-05-23,Shampoo,Personal Care,North,118,120,14160
+2025-01-30,Rice,Groceries,West,142,50,7100
+2025-04-13,Soap,Personal Care,North,170,35,5950
+2024-05-23,Rice,Groceries,East,128,50,6400
+2025-11-23,Oil,Groceries,South,251,150,37650
+2025-02-01,Oil,Groceries,North,182,150,27300
+2024-08-02,Shampoo,Personal Care,East,94,120,11280
+2025-10-19,Soap,Personal Care,North,125,35,4375
+2025-05-06,Rice,Groceries,North,249,50,12450
+2025-06-02,Tea,Beverages,North,187,80,14960
+2024-06-18,Rice,Groceries,South,46,50,2300
+2025-09-25,Oil,Groceries,North,48,150,7200
+2024-06-13,Tea,Beverages,East,155,80,12400
+2025-05-10,Shampoo,Personal Care,North,105,120,12600
+2025-05-14,Rice,Groceries,East,90,50,4500
+2024-08-04,Shampoo,Personal Care,West,55,120,6600
+2024-03-10,Soap,Personal Care,East,38,35,1330
+2025-03-20,Soap,Personal Care,South,186,35,6510
+2024-03-31,Oil,Groceries,South,38,150,5700
+2024-02-08,Tea,Beverages,East,192,80,15360
+2025-10-14,Oil,Groceries,West,195,150,29250
+2024-02-27,Soap,Personal Care,West,219,35,7665
+2024-12-26,Rice,Groceries,East,302,50,15100
+2024-12-13,Tea,Beverages,North,283,80,22640
+2025-05-22,Rice,Groceries,North,75,50,3750
+2024-04-26,Tea,Beverages,South,63,80,5040
+2025-11-15,Shampoo,Personal Care,North,89,120,10680
+2024-05-28,Tea,Beverages,North,222,80,17760
+2024-08-16,Soap,Personal Care,East,166,35,5810
+2025-06-15,Rice,Groceries,South,66,50,3300
+2024-08-20,Rice,Groceries,South,162,50,8100
+2025-02-18,Rice,Groceries,North,73,50,3650
+2024-09-15,Rice,Groceries,East,31,50,1550
+2024-11-25,Tea,Beverages,West,230,80,18400
+2025-10-29,Shampoo,Personal Care,West,190,120,22800
+2024-12-13,Soap,Personal Care,South,209,35,7315
+2025-11-28,Soap,Personal Care,South,63,35,2205
+2024-02-10,Soap,Personal Care,West,174,35,6090
+2025-05-16,Rice,Groceries,North,180,50,9000
+2025-12-24,Shampoo,Personal Care,West,237,120,28440
+2025-07-11,Biscuits,Snacks,North,153,20,3060
+2025-08-16,Biscuits,Snacks,West,216,20,4320
+2025-03-25,Oil,Groceries,West,49,150,7350
+2024-08-29,Biscuits,Snacks,North,24,20,480
+2024-04-28,Rice,Groceries,South,84,50,4200
+2024-05-25,Rice,Groceries,East,104,50,5200
+2024-10-08,Rice,Groceries,South,105,50,5250
+2025-11-19,Shampoo,Personal Care,North,157,120,18840
+2024-04-14,Biscuits,Snacks,East,148,20,2960
+2025-02-08,Tea,Beverages,West,228,80,18240
+2025-12-09,Shampoo,Personal Care,South,29,120,3480
+2025-03-12,Shampoo,Personal Care,North,184,120,22080
+2025-12-14,Oil,Groceries,East,221,150,33150
+2024-03-25,Tea,Beverages,North,129,80,10320
+2024-01-01,Biscuits,Snacks,North,224,20,4480
+2025-03-21,Rice,Groceries,North,51,50,2550
+2024-02-03,Soap,Personal Care,East,91,35,3185
+2025-07-04,Oil,Groceries,South,181,150,27150
+2025-03-13,Tea,Beverages,East,142,80,11360
+2024-11-01,Soap,Personal Care,North,98,35,3430
+2024-08-23,Shampoo,Personal Care,South,241,120,28920
+2025-02-04,Shampoo,Personal Care,North,161,120,19320
+2025-07-31,Biscuits,Snacks,East,122,20,2440
+2025-02-25,Soap,Personal Care,South,57,35,1995
+2024-11-01,Oil,Groceries,South,66,150,9900
+2024-11-30,Biscuits,Snacks,East,283,20,5660
+2024-11-03,Rice,Groceries,South,329,50,16450
+2024-11-30,Soap,Personal Care,South,168,35,5880
+2025-07-16,Rice,Groceries,North,48,50,2400
+2024-05-17,Rice,Groceries,South,36,50,1800
+2025-05-22,Soap,Personal Care,West,88,35,3080
+2025-06-29,Tea,Beverages,North,213,80,17040
+2024-07-23,Tea,Beverages,East,62,80,4960
+2024-04-20,Rice,Groceries,East,202,50,10100
+2024-04-04,Biscuits,Snacks,South,163,20,3260
+2025-06-03,Soap,Personal Care,West,151,35,5285
+2025-11-26,Rice,Groceries,East,155,50,7750
+2024-07-13,Biscuits,Snacks,North,179,20,3580
+2024-03-01,Oil,Groceries,East,166,150,24900
+2024-01-05,Oil,Groceries,West,189,150,28350
+2025-06-17,Shampoo,Personal Care,South,20,120,2400
+2025-10-06,Rice,Groceries,West,147,50,7350
+2024-02-15,Oil,Groceries,North,97,150,14550
+2025-12-30,Shampoo,Personal Care,East,124,120,14880
+2024-09-05,Rice,Groceries,South,75,50,3750
+2024-12-15,Biscuits,Snacks,East,90,20,1800
+2025-07-26,Rice,Groceries,South,55,50,2750
+2024-09-13,Rice,Groceries,East,199,50,9950
+2025-12-19,Tea,Beverages,South,319,80,25520
+2024-01-28,Tea,Beverages,West,149,80,11920
+2024-12-30,Oil,Groceries,South,278,150,41700
+2024-11-07,Biscuits,Snacks,East,29,20,580
+2025-09-14,Tea,Beverages,East,37,80,2960
+2025-05-20,Tea,Beverages,East,134,80,10720
+2024-01-15,Rice,Groceries,East,248,50,12400
+2024-01-28,Oil,Groceries,East,204,150,30600
+2024-09-29,Tea,Beverages,South,145,80,11600
+2025-06-20,Rice,Groceries,North,231,50,11550
+2024-01-25,Soap,Personal Care,South,86,35,3010
+2024-08-20,Shampoo,Personal Care,South,130,120,15600
+2024-08-15,Tea,Beverages,South,130,80,10400
+2025-01-03,Soap,Personal Care,East,61,35,2135
+2025-02-28,Shampoo,Personal Care,South,199,120,23880
+2024-10-08,Oil,Groceries,East,274,150,41100
+2024-11-10,Shampoo,Personal Care,South,334,120,40080
+2025-01-11,Rice,Groceries,North,169,50,8450
+2024-10-03,Tea,Beverages,South,176,80,14080
+2025-05-30,Tea,Beverages,East,209,80,16720
+2024-12-15,Rice,Groceries,East,202,50,10100
+2024-08-30,Shampoo,Personal Care,West,171,120,20520
+2024-08-10,Tea,Beverages,South,231,80,18480
+2024-03-15,Soap,Personal Care,East,153,35,5355
+2024-04-27,Rice,Groceries,South,249,50,12450
+2025-07-27,Rice,Groceries,South,98,50,4900
+2025-12-15,Oil,Groceries,East,259,150,38850
+2024-10-26,Shampoo,Personal Care,South,233,120,27960
+2024-04-27,Soap,Personal Care,East,231,35,8085
+2024-08-12,Soap,Personal Care,North,159,35,5565
+2025-07-12,Rice,Groceries,South,161,50,8050
+2024-11-15,Tea,Beverages,North,195,80,15600
+2024-05-18,Soap,Personal Care,North,22,35,770
+2025-11-03,Tea,Beverages,South,39,80,3120
+2024-09-17,Oil,Groceries,West,149,150,22350
+2024-01-13,Oil,Groceries,West,84,150,12600
+2024-11-14,Shampoo,Personal Care,North,48,120,5760
+2025-07-03,Biscuits,Snacks,South,114,20,2280
+2025-08-03,Tea,Beverages,West,197,80,15760
+2024-11-29,Shampoo,Personal Care,West,299,120,35880
+2024-05-16,Oil,Groceries,West,246,150,36900
+2025-06-30,Rice,Groceries,West,83,50,4150
+2025-07-25,Shampoo,Personal Care,West,30,120,3600
+2024-08-16,Tea,Beverages,West,49,80,3920
+2024-10-17,Shampoo,Personal Care,North,32,120,3840
+2025-01-13,Tea,Beverages,South,81,80,6480
+2024-05-11,Rice,Groceries,North,61,50,3050
+2024-03-29,Oil,Groceries,West,91,150,13650
+2024-10-21,Tea,Beverages,West,267,80,21360
+2025-09-28,Tea,Beverages,North,42,80,3360
+2025-07-28,Rice,Groceries,North,164,50,8200
+2024-08-12,Oil,Groceries,South,72,150,10800
+2025-09-07,Biscuits,Snacks,East,198,20,3960
+2024-07-16,Tea,Beverages,East,154,80,12320
+2024-06-27,Oil,Groceries,West,34,150,5100
+2025-09-14,Shampoo,Personal Care,North,241,120,28920
+2024-08-18,Biscuits,Snacks,West,176,20,3520
+2025-07-03,Rice,Groceries,North,248,50,12400
+2025-02-14,Rice,Groceries,South,215,50,10750
+2025-08-20,Oil,Groceries,South,24,150,3600
+2025-09-26,Oil,Groceries,North,137,150,20550
+2024-06-07,Soap,Personal Care,North,235,35,8225
+2025-11-26,Shampoo,Personal Care,West,32,120,3840
+2024-06-05,Soap,Personal Care,West,192,35,6720
+2024-05-09,Biscuits,Snacks,East,134,20,2680
+2024-10-18,Oil,Groceries,East,62,150,9300
+2024-03-09,Soap,Personal Care,East,93,35,3255
+2025-07-03,Tea,Beverages,West,42,80,3360
+2024-12-11,Tea,Beverages,East,214,80,17120
+2024-08-05,Shampoo,Personal Care,West,209,120,25080
+2024-07-28,Rice,Groceries,North,130,50,6500
+2025-09-07,Soap,Personal Care,East,223,35,7805
+2024-12-21,Soap,Personal Care,North,187,35,6545
+2024-05-06,Oil,Groceries,North,111,150,16650
+2025-01-12,Rice,Groceries,South,70,50,3500
+2024-01-29,Tea,Beverages,West,60,80,4800
+2025-12-26,Biscuits,Snacks,East,27,20,540
+2025-09-04,Shampoo,Personal Care,South,129,120,15480
+2025-02-23,Tea,Beverages,East,76,80,6080
+2024-01-01,Tea,Beverages,East,134,80,10720
+2025-10-22,Rice,Groceries,North,210,50,10500
+2024-07-20,Soap,Personal Care,North,136,35,4760
+2025-10-27,Rice,Groceries,East,110,50,5500
+2024-08-31,Rice,Groceries,South,94,50,4700
+2025-01-20,Oil,Groceries,East,181,150,27150
+2024-12-12,Rice,Groceries,West,256,50,12800
+2024-06-27,Tea,Beverages,West,44,80,3520
+2024-06-28,Tea,Beverages,North,107,80,8560
+2024-06-09,Rice,Groceries,North,82,50,4100
+2025-10-23,Oil,Groceries,West,179,150,26850
+2025-04-13,Rice,Groceries,East,100,50,5000
+2024-03-24,Rice,Groceries,North,167,50,8350
+2025-09-21,Tea,Beverages,West,82,80,6560
+2025-12-01,Rice,Groceries,East,27,50,1350
+2024-05-20,Tea,Beverages,East,198,80,15840
+2025-12-23,Tea,Beverages,West,238,80,19040
+2024-10-11,Rice,Groceries,North,324,50,16200
+2024-10-12,Biscuits,Snacks,South,27,20,540
+2025-08-12,Biscuits,Snacks,East,213,20,4260
+2025-05-16,Soap,Personal Care,North,133,35,4655
+2024-08-09,Tea,Beverages,East,82,80,6560
+2025-10-05,Rice,Groceries,West,237,50,11850
+2024-02-24,Biscuits,Snacks,West,29,20,580
+2025-04-02,Biscuits,Snacks,South,181,20,3620
+2025-01-14,Rice,Groceries,East,74,50,3700
+2025-04-20,Oil,Groceries,East,112,150,16800
+2024-01-08,Rice,Groceries,North,86,50,4300
+2025-03-18,Shampoo,Personal Care,West,73,120,8760
+2024-08-26,Shampoo,Personal Care,East,70,120,8400
+2025-08-31,Soap,Personal Care,East,27,35,945
+2025-02-21,Biscuits,Snacks,West,107,20,2140
+2024-03-18,Tea,Beverages,East,163,80,13040
+2025-03-27,Soap,Personal Care,North,201,35,7035
+2025-04-13,Tea,Beverages,East,74,80,5920
+2024-01-07,Oil,Groceries,East,180,150,27000
+2024-05-30,Shampoo,Personal Care,East,131,120,15720
+2025-01-15,Biscuits,Snacks,West,48,20,960
+2025-11-30,Oil,Groceries,South,199,150,29850
+2025-12-09,Soap,Personal Care,East,201,35,7035
+2025-12-07,Soap,Personal Care,West,32,35,1120
+2024-09-12,Tea,Beverages,North,245,80,19600
+2024-02-22,Soap,Personal Care,East,105,35,3675
+2024-12-29,Rice,Groceries,South,238,50,11900
+2025-09-23,Biscuits,Snacks,South,234,20,4680
+2024-05-07,Rice,Groceries,South,134,50,6700
+2024-07-27,Tea,Beverages,North,59,80,4720
+2024-08-24,Rice,Groceries,East,220,50,11000
+2024-10-04,Biscuits,Snacks,South,31,20,620
+2025-10-27,Oil,Groceries,North,172,150,25800
+2025-09-01,Shampoo,Personal Care,East,89,120,10680
+2024-05-25,Shampoo,Personal Care,South,119,120,14280
+2024-02-10,Tea,Beverages,South,36,80,2880
+2025-11-07,Rice,Groceries,South,190,50,9500
+2025-08-10,Shampoo,Personal Care,South,105,120,12600
+2024-01-27,Rice,Groceries,East,153,50,7650
+2024-06-16,Oil,Groceries,West,72,150,10800
+2025-03-30,Oil,Groceries,North,164,150,24600
+2025-04-20,Tea,Beverages,South,65,80,5200
+2025-07-29,Oil,Groceries,West,73,150,10950
+2024-12-28,Rice,Groceries,East,270,50,13500
+2024-10-18,Biscuits,Snacks,South,64,20,1280
+2024-05-28,Biscuits,Snacks,West,30,20,600
+2025-05-26,Soap,Personal Care,North,206,35,7210
+2024-08-14,Tea,Beverages,South,74,80,5920
+2025-09-14,Tea,Beverages,South,88,80,7040
+2024-11-07,Rice,Groceries,South,74,50,3700
+2024-05-27,Biscuits,Snacks,East,100,20,2000
+2025-05-21,Shampoo,Personal Care,East,245,120,29400
+2024-07-19,Oil,Groceries,South,92,150,13800
+2025-12-13,Rice,Groceries,North,318,50,15900
+2024-03-01,Biscuits,Snacks,West,61,20,1220
+2024-01-25,Biscuits,Snacks,East,248,20,4960
+2024-04-17,Soap,Personal Care,East,241,35,8435
+2024-04-11,Oil,Groceries,West,38,150,5700
+2025-09-04,Soap,Personal Care,East,68,35,2380
+2024-01-17,Oil,Groceries,North,74,150,11100
+2025-05-11,Soap,Personal Care,South,99,35,3465
+2024-08-03,Biscuits,Snacks,West,242,20,4840
+2025-10-22,Rice,Groceries,East,334,50,16700
+2025-01-08,Tea,Beverages,West,44,80,3520
+2025-04-10,Rice,Groceries,West,162,50,8100
+2025-07-24,Oil,Groceries,North,128,150,19200
+2025-06-21,Oil,Groceries,West,218,150,32700
+2025-02-04,Oil,Groceries,North,105,150,15750
+2024-09-06,Tea,Beverages,East,136,80,10880
+2025-06-02,Rice,Groceries,East,195,50,9750
+2025-05-12,Biscuits,Snacks,East,240,20,4800
+2025-08-16,Tea,Beverages,West,186,80,14880
+2025-02-05,Biscuits,Snacks,South,122,20,2440
+2024-09-29,Tea,Beverages,East,171,80,13680
+2025-09-11,Soap,Personal Care,North,117,35,4095
+2024-05-10,Shampoo,Personal Care,East,187,120,22440
+2024-07-01,Soap,Personal Care,East,34,35,1190
+2025-05-11,Soap,Personal Care,North,233,35,8155
+2025-01-31,Oil,Groceries,North,35,150,5250
+2025-05-07,Oil,Groceries,West,145,150,21750
+2025-03-25,Biscuits,Snacks,South,53,20,1060
+2025-02-17,Biscuits,Snacks,East,32,20,640
+2024-05-20,Oil,Groceries,West,115,150,17250
+2024-02-08,Tea,Beverages,West,48,80,3840
+2025-04-21,Tea,Beverages,North,204,80,16320
+2024-09-28,Soap,Personal Care,East,140,35,4900
+2024-09-22,Tea,Beverages,North,122,80,9760
+2024-12-05,Shampoo,Personal Care,North,325,120,39000
+2025-11-19,Biscuits,Snacks,North,217,20,4340
+2025-01-10,Tea,Beverages,South,87,80,6960
+2024-05-25,Tea,Beverages,North,172,80,13760
+2025-03-07,Rice,Groceries,North,226,50,11300
+2025-08-07,Rice,Groceries,North,107,50,5350
+2024-05-19,Biscuits,Snacks,South,56,20,1120
+2024-03-01,Shampoo,Personal Care,East,143,120,17160
+2025-12-10,Tea,Beverages,West,40,80,3200
+2024-03-02,Shampoo,Personal Care,South,172,120,20640
+2025-12-11,Soap,Personal Care,West,105,35,3675
+2025-08-06,Soap,Personal Care,North,82,35,2870
+2024-11-05,Shampoo,Personal Care,East,174,120,20880
+2024-11-25,Biscuits,Snacks,South,102,20,2040
+2024-08-05,Rice,Groceries,North,22,50,1100
+2025-05-31,Shampoo,Personal Care,South,66,120,7920
+2025-12-27,Rice,Groceries,North,159,50,7950
+2024-01-20,Oil,Groceries,North,80,150,12000
+2025-05-04,Biscuits,Snacks,South,101,20,2020
+2024-03-02,Rice,Groceries,West,22,50,1100
+2024-06-08,Biscuits,Snacks,South,32,20,640
+2024-04-29,Shampoo,Personal Care,East,108,120,12960
+2024-11-24,Soap,Personal Care,South,162,35,5670
+2025-09-01,Biscuits,Snacks,North,203,20,4060
+2024-11-18,Biscuits,Snacks,West,64,20,1280
+2025-10-10,Biscuits,Snacks,North,330,20,6600
+2024-11-27,Oil,Groceries,North,305,150,45750
+2024-02-09,Rice,Groceries,North,158,50,7900
+2024-08-13,Soap,Personal Care,East,57,35,1995
+2024-11-23,Biscuits,Snacks,North,263,20,5260
+2025-08-24,Oil,Groceries,South,56,150,8400
+2024-11-11,Shampoo,Personal Care,West,291,120,34920
+2025-08-15,Oil,Groceries,West,64,150,9600
+2024-08-11,Tea,Beverages,North,134,80,10720
+2025-11-28,Biscuits,Snacks,West,79,20,1580
+2024-02-09,Biscuits,Snacks,North,52,20,1040
+2024-09-18,Biscuits,Snacks,West,187,20,3740
+2024-04-01,Rice,Groceries,East,78,50,3900
+2025-11-11,Shampoo,Personal Care,East,86,120,10320
+2024-12-10,Shampoo,Personal Care,South,160,120,19200
+2024-07-09,Biscuits,Snacks,South,207,20,4140
+2024-01-07,Shampoo,Personal Care,East,64,120,7680
+2024-01-31,Oil,Groceries,South,179,150,26850
+2024-12-28,Shampoo,Personal Care,South,78,120,9360
+2024-03-22,Soap,Personal Care,South,225,35,7875
+2025-08-11,Shampoo,Personal Care,West,58,120,6960
+2024-08-11,Shampoo,Personal Care,South,174,120,20880
+2024-04-22,Rice,Groceries,North,123,50,6150
+2024-08-10,Oil,Groceries,West,211,150,31650
+2024-12-30,Biscuits,Snacks,West,120,20,2400
+2025-04-11,Tea,Beverages,East,93,80,7440
+2024-08-20,Oil,Groceries,East,175,150,26250
+2025-07-25,Tea,Beverages,North,240,80,19200
+2024-10-04,Soap,Personal Care,West,155,35,5425
+2025-04-28,Oil,Groceries,West,238,150,35700
+2024-07-10,Rice,Groceries,West,169,50,8450
+2025-02-04,Oil,Groceries,South,212,150,31800
+2024-01-22,Oil,Groceries,West,229,150,34350
+2024-11-01,Tea,Beverages,West,261,80,20880
+2024-10-11,Soap,Personal Care,West,332,35,11620
+2025-01-15,Soap,Personal Care,East,48,35,1680
+2024-02-02,Tea,Beverages,East,98,80,7840
+2025-04-03,Oil,Groceries,East,45,150,6750
+2025-04-26,Tea,Beverages,South,48,80,3840
+2025-05-30,Rice,Groceries,East,160,50,8000
+2025-05-03,Shampoo,Personal Care,North,94,120,11280
+2024-05-09,Tea,Beverages,West,41,80,3280
+2025-04-03,Biscuits,Snacks,East,100,20,2000
+2025-01-16,Soap,Personal Care,West,111,35,3885
+2024-01-21,Shampoo,Personal Care,East,103,120,12360
+2025-10-20,Rice,Groceries,North,202,50,10100
+2025-05-21,Rice,Groceries,South,143,50,7150
+2025-06-10,Oil,Groceries,North,182,150,27300
+2025-06-07,Oil,Groceries,East,227,150,34050
+2025-06-22,Soap,Personal Care,South,236,35,8260
+2025-10-18,Shampoo,Personal Care,North,36,120,4320
+2025-08-13,Biscuits,Snacks,South,69,20,1380
+2024-07-17,Biscuits,Snacks,North,211,20,4220
+2025-11-23,Soap,Personal Care,South,202,35,7070
+2025-07-11,Rice,Groceries,South,225,50,11250
+2025-03-30,Rice,Groceries,South,103,50,5150
+2025-06-04,Tea,Beverages,West,207,80,16560
+2025-12-26,Tea,Beverages,North,183,80,14640
+2025-01-20,Biscuits,Snacks,West,224,20,4480
+2025-12-21,Shampoo,Personal Care,South,325,120,39000
+2024-11-15,Oil,Groceries,South,153,150,22950
+2024-06-14,Biscuits,Snacks,North,236,20,4720
+2024-04-11,Rice,Groceries,West,30,50,1500
+2024-08-01,Biscuits,Snacks,West,60,20,1200
+2025-02-04,Soap,Personal Care,North,65,35,2275
+2025-11-02,Tea,Beverages,South,149,80,11920
+2025-10-21,Rice,Groceries,South,252,50,12600
+2024-08-29,Soap,Personal Care,North,21,35,735
+2024-08-12,Rice,Groceries,North,224,50,11200
+2025-08-11,Soap,Personal Care,South,169,35,5915
+2024-04-12,Oil,Groceries,South,122,150,18300
+2024-03-30,Tea,Beverages,South,162,80,12960
+2024-04-15,Soap,Personal Care,North,123,35,4305
+2024-11-12,Biscuits,Snacks,East,206,20,4120
+2024-01-09,Tea,Beverages,North,122,80,9760
+2024-08-10,Rice,Groceries,South,223,50,11150
+2024-09-20,Oil,Groceries,West,81,150,12150
+2024-03-24,Tea,Beverages,East,146,80,11680
+2024-01-07,Biscuits,Snacks,West,227,20,4540
+2025-01-24,Oil,Groceries,South,173,150,25950
+2025-05-29,Rice,Groceries,West,125,50,6250
+2024-01-14,Biscuits,Snacks,South,31,20,620
+2024-03-27,Soap,Personal Care,North,44,35,1540
+2024-10-27,Biscuits,Snacks,South,224,20,4480
+2025-07-20,Tea,Beverages,West,192,80,15360
+2025-09-22,Shampoo,Personal Care,East,51,120,6120
+2024-11-02,Soap,Personal Care,South,292,35,10220
+2025-12-23,Tea,Beverages,North,155,80,12400
+2024-11-07,Rice,Groceries,East,202,50,10100
+2025-12-14,Biscuits,Snacks,East,280,20,5600
+2024-04-02,Tea,Beverages,East,226,80,18080
+2024-12-18,Soap,Personal Care,North,152,35,5320
+2025-12-25,Oil,Groceries,North,58,150,8700
+2025-02-07,Shampoo,Personal Care,West,239,120,28680
+2024-12-29,Tea,Beverages,West,279,80,22320
+2024-05-31,Oil,Groceries,North,198,150,29700
+2025-08-30,Rice,Groceries,West,136,50,6800
+2025-05-26,Soap,Personal Care,South,98,35,3430
+2025-02-21,Soap,Personal Care,South,58,35,2030
+2025-01-05,Oil,Groceries,South,144,150,21600
+2024-09-24,Biscuits,Snacks,North,37,20,740
+2025-07-05,Shampoo,Personal Care,East,244,120,29280
+2025-06-03,Soap,Personal Care,West,241,35,8435
+2025-08-21,Oil,Groceries,West,33,150,4950
+2024-11-29,Oil,Groceries,East,75,150,11250
+2025-07-06,Tea,Beverages,South,79,80,6320
+2025-01-15,Tea,Beverages,West,236,80,18880
+2024-03-24,Oil,Groceries,East,89,150,13350
+2024-05-24,Biscuits,Snacks,North,47,20,940
+2024-03-06,Biscuits,Snacks,North,24,20,480
+2025-03-24,Soap,Personal Care,West,183,35,6405
+2024-10-27,Biscuits,Snacks,South,288,20,5760
+2025-09-21,Tea,Beverages,West,221,80,17680
+2025-08-27,Oil,Groceries,West,113,150,16950
+2024-12-26,Rice,Groceries,North,52,50,2600
+2025-11-13,Soap,Personal Care,North,102,35,3570
+2025-07-29,Tea,Beverages,West,47,80,3760
+2024-04-30,Biscuits,Snacks,North,194,20,3880
+2024-07-22,Shampoo,Personal Care,North,139,120,16680
+2025-07-09,Soap,Personal Care,East,226,35,7910
+2025-09-11,Biscuits,Snacks,North,167,20,3340
+2024-11-29,Oil,Groceries,North,75,150,11250
+2024-01-20,Oil,Groceries,North,20,150,3000
+2024-04-28,Biscuits,Snacks,South,248,20,4960
+2024-02-28,Shampoo,Personal Care,North,198,120,23760
+2024-07-24,Soap,Personal Care,South,39,35,1365
+2025-11-23,Oil,Groceries,West,83,150,12450
+2024-05-05,Oil,Groceries,North,69,150,10350
+2024-07-03,Biscuits,Snacks,South,170,20,3400
+2025-03-03,Tea,Beverages,West,170,80,13600
+2025-01-18,Tea,Beverages,North,71,80,5680
+2024-12-01,Oil,Groceries,South,193,150,28950
+2025-01-09,Oil,Groceries,North,148,150,22200
+2025-10-30,Tea,Beverages,North,141,80,11280
+2024-06-23,Oil,Groceries,North,74,150,11100
+2024-04-28,Oil,Groceries,East,221,150,33150
+2025-02-17,Oil,Groceries,South,164,150,24600
+2025-06-21,Rice,Groceries,West,238,50,11900
+2024-12-10,Tea,Beverages,West,70,80,5600
+2024-01-01,Biscuits,Snacks,East,227,20,4540
+2025-10-15,Shampoo,Personal Care,West,118,120,14160
+2024-12-26,Oil,Groceries,South,322,150,48300
+2025-12-04,Tea,Beverages,East,124,80,9920
+2024-06-09,Rice,Groceries,North,195,50,9750
+2025-08-07,Shampoo,Personal Care,North,178,120,21360
+2025-05-03,Biscuits,Snacks,West,117,20,2340
+2025-01-15,Tea,Beverages,South,151,80,12080
+2025-09-05,Biscuits,Snacks,South,245,20,4900
+2025-08-16,Shampoo,Personal Care,North,42,120,5040
+2024-12-30,Biscuits,Snacks,North,144,20,2880
+2025-03-30,Rice,Groceries,North,162,50,8100
+2024-03-05,Soap,Personal Care,South,218,35,7630
+2024-05-22,Shampoo,Personal Care,East,79,120,9480
+2025-08-27,Rice,Groceries,North,68,50,3400
+2025-05-11,Biscuits,Snacks,West,121,20,2420
+2024-09-23,Biscuits,Snacks,West,129,20,2580
+2024-01-03,Shampoo,Personal Care,South,91,120,10920
+2025-03-25,Tea,Beverages,West,136,80,10880
+2024-08-08,Oil,Groceries,North,31,150,4650
+2024-05-12,Oil,Groceries,West,56,150,8400
+2024-10-26,Soap,Personal Care,East,83,35,2905
+2024-12-08,Tea,Beverages,South,171,80,13680
+2025-03-02,Shampoo,Personal Care,North,170,120,20400
+2025-09-10,Shampoo,Personal Care,West,162,120,19440
+2025-12-15,Biscuits,Snacks,East,117,20,2340
+2024-05-20,Tea,Beverages,East,53,80,4240
+2024-11-29,Shampoo,Personal Care,West,183,120,21960
+2025-07-17,Tea,Beverages,East,176,80,14080
+2024-06-04,Biscuits,Snacks,West,163,20,3260
+2024-04-15,Soap,Personal Care,South,165,35,5775
+2024-01-02,Rice,Groceries,North,151,50,7550
+2024-03-30,Rice,Groceries,South,222,50,11100
+2024-09-19,Soap,Personal Care,South,58,35,2030
+2024-06-07,Rice,Groceries,South,208,50,10400
+2024-10-24,Soap,Personal Care,West,290,35,10150
+2025-01-19,Soap,Personal Care,West,192,35,6720
+2024-12-27,Biscuits,Snacks,North,186,20,3720
+2024-04-27,Shampoo,Personal Care,South,239,120,28680
+2024-01-26,Rice,Groceries,East,29,50,1450
+2025-01-12,Rice,Groceries,North,189,50,9450
+2025-08-06,Rice,Groceries,South,110,50,5500
+2024-10-19,Soap,Personal Care,South,230,35,8050
+2025-06-14,Soap,Personal Care,West,186,35,6510
+2024-07-20,Rice,Groceries,South,166,50,8300
+2025-11-06,Oil,Groceries,North,272,150,40800
+2024-08-29,Shampoo,Personal Care,East,68,120,8160
+2025-04-27,Soap,Personal Care,South,180,35,6300
+2025-09-22,Shampoo,Personal Care,North,169,120,20280
+2025-03-07,Shampoo,Personal Care,East,182,120,21840
+2025-03-30,Biscuits,Snacks,South,220,20,4400
+2025-08-12,Shampoo,Personal Care,North,204,120,24480
+2024-09-10,Rice,Groceries,South,83,50,4150
+2024-09-19,Shampoo,Personal Care,South,86,120,10320
+2025-07-07,Tea,Beverages,North,186,80,14880
+2025-04-03,Soap,Personal Care,South,38,35,1330
+2025-08-02,Oil,Groceries,South,61,150,9150
+2024-10-14,Shampoo,Personal Care,South,74,120,8880
+2024-12-18,Soap,Personal Care,East,124,35,4340
+2025-10-09,Rice,Groceries,East,120,50,6000
+2025-02-28,Soap,Personal Care,North,68,35,2380
+2025-10-03,Soap,Personal Care,North,257,35,8995
+2025-06-22,Shampoo,Personal Care,West,249,120,29880
+2025-12-12,Oil,Groceries,East,85,150,12750
+2025-01-15,Oil,Groceries,East,105,150,15750
+2024-05-09,Soap,Personal Care,South,121,35,4235
+2024-07-27,Biscuits,Snacks,South,234,20,4680
+2024-04-25,Tea,Beverages,West,205,80,16400
+2025-07-01,Shampoo,Personal Care,North,240,120,28800
+2024-10-13,Rice,Groceries,East,306,50,15300
+2025-09-09,Tea,Beverages,South,140,80,11200
+2024-02-24,Soap,Personal Care,North,163,35,5705
+2025-10-09,Soap,Personal Care,East,220,35,7700
+2025-06-25,Shampoo,Personal Care,East,111,120,13320
+2025-09-18,Tea,Beverages,North,231,80,18480
+2024-09-04,Soap,Personal Care,North,140,35,4900
+2024-10-12,Shampoo,Personal Care,West,292,120,35040
+2025-02-09,Oil,Groceries,West,51,150,7650
+2024-06-09,Shampoo,Personal Care,West,223,120,26760
+2025-07-03,Soap,Personal Care,South,161,35,5635
+2025-04-25,Oil,Groceries,North,85,150,12750
+2024-12-26,Shampoo,Personal Care,South,321,120,38520
+2025-03-24,Biscuits,Snacks,East,199,20,3980
+2025-12-02,Oil,Groceries,West,309,150,46350
+2024-11-06,Tea,Beverages,East,228,80,18240
+2024-05-22,Tea,Beverages,West,120,80,9600
+2024-08-31,Oil,Groceries,West,68,150,10200
+2024-02-11,Tea,Beverages,South,192,80,15360
+2024-06-06,Oil,Groceries,South,225,150,33750
+2024-05-13,Biscuits,Snacks,West,26,20,520
+2025-06-09,Rice,Groceries,East,168,50,8400
+2025-11-05,Oil,Groceries,East,201,150,30150
+2025-04-10,Tea,Beverages,West,229,80,18320
+2024-09-22,Rice,Groceries,South,44,50,2200
+2024-09-09,Tea,Beverages,North,183,80,14640
+2024-04-04,Tea,Beverages,North,129,80,10320
+2024-12-01,Tea,Beverages,South,194,80,15520
+2025-03-11,Biscuits,Snacks,East,188,20,3760
+2024-01-25,Shampoo,Personal Care,North,245,120,29400
+2025-01-26,Shampoo,Personal Care,South,215,120,25800
+2025-06-20,Soap,Personal Care,North,207,35,7245
+2024-01-12,Soap,Personal Care,North,50,35,1750
+2025-06-15,Oil,Groceries,North,79,150,11850
+2025-03-22,Tea,Beverages,West,112,80,8960
+2024-02-12,Tea,Beverages,South,79,80,6320
+2025-10-24,Biscuits,Snacks,East,32,20,640
+2025-04-11,Oil,Groceries,South,108,150,16200
+2025-10-03,Tea,Beverages,East,265,80,21200
+2024-09-09,Rice,Groceries,East,102,50,5100
+2024-04-08,Shampoo,Personal Care,North,175,120,21000
+2024-07-08,Tea,Beverages,East,26,80,2080
+2024-03-20,Soap,Personal Care,North,23,35,805
+2025-09-06,Rice,Groceries,North,122,50,6100
+2025-01-14,Soap,Personal Care,North,71,35,2485
+2025-02-23,Soap,Personal Care,South,197,35,6895
+2024-03-03,Shampoo,Personal Care,West,210,120,25200
+2025-07-27,Shampoo,Personal Care,East,26,120,3120
+2024-06-03,Soap,Personal Care,South,33,35,1155
+2025-03-30,Shampoo,Personal Care,North,105,120,12600
+2025-10-06,Tea,Beverages,East,201,80,16080
+2025-07-27,Biscuits,Snacks,North,249,20,4980
+2025-08-13,Shampoo,Personal Care,South,234,120,28080
+2025-02-26,Shampoo,Personal Care,North,32,120,3840
+2024-07-31,Oil,Groceries,South,232,150,34800
+2025-11-23,Oil,Groceries,North,259,150,38850
+2025-11-02,Soap,Personal Care,North,332,35,11620
+2025-05-11,Soap,Personal Care,East,210,35,7350
+2024-11-03,Shampoo,Personal Care,South,290,120,34800
+2025-06-29,Soap,Personal Care,West,101,35,3535
+2024-08-14,Rice,Groceries,North,199,50,9950
+2025-02-25,Oil,Groceries,North,61,150,9150
+2025-01-31,Rice,Groceries,North,211,50,10550
+2024-01-17,Rice,Groceries,North,148,50,7400
+2024-05-09,Soap,Personal Care,West,48,35,1680
+2024-04-06,Oil,Groceries,South,77,150,11550
+2024-08-19,Shampoo,Personal Care,West,222,120,26640
+2025-12-26,Rice,Groceries,East,221,50,11050
+2024-06-21,Biscuits,Snacks,North,179,20,3580
+2025-03-24,Shampoo,Personal Care,West,96,120,11520
+2024-07-18,Rice,Groceries,East,62,50,3100
+2025-01-19,Shampoo,Personal Care,East,171,120,20520
+2025-04-27,Rice,Groceries,North,167,50,8350
+2024-10-03,Oil,Groceries,East,174,150,26100
+2024-08-15,Biscuits,Snacks,West,162,20,3240
+2024-07-29,Biscuits,Snacks,West,70,20,1400
+2025-05-05,Oil,Groceries,North,24,150,3600
+2024-12-15,Tea,Beverages,West,36,80,2880
+2024-11-15,Oil,Groceries,South,175,150,26250
+2025-01-02,Soap,Personal Care,North,242,35,8470
+2025-10-09,Rice,Groceries,North,287,50,14350
+2025-04-07,Oil,Groceries,East,68,150,10200
+2025-01-16,Soap,Personal Care,South,124,35,4340
+2024-06-17,Rice,Groceries,South,138,50,6900
+2024-07-08,Oil,Groceries,South,168,150,25200
+2025-11-06,Soap,Personal Care,East,28,35,980
+2025-01-08,Shampoo,Personal Care,North,179,120,21480
+2024-12-16,Soap,Personal Care,South,40,35,1400
+2025-06-05,Rice,Groceries,West,165,50,8250
+2024-07-01,Rice,Groceries,North,78,50,3900
+2024-05-03,Oil,Groceries,North,133,150,19950
+2025-02-17,Soap,Personal Care,North,191,35,6685
+2024-10-14,Biscuits,Snacks,South,178,20,3560
+2024-05-01,Tea,Beverages,East,58,80,4640
+2025-05-11,Soap,Personal Care,North,194,35,6790
+2025-06-13,Shampoo,Personal Care,North,168,120,20160
+2025-09-29,Tea,Beverages,West,154,80,12320
+2025-10-24,Soap,Personal Care,West,299,35,10465
+2024-09-12,Tea,Beverages,South,108,80,8640
+2025-06-17,Soap,Personal Care,North,32,35,1120
+2025-04-10,Oil,Groceries,North,232,150,34800
+2025-04-07,Soap,Personal Care,East,69,35,2415
+2025-08-29,Biscuits,Snacks,East,107,20,2140
+2024-02-13,Shampoo,Personal Care,South,190,120,22800
+2025-02-24,Shampoo,Personal Care,North,203,120,24360
+2025-05-29,Tea,Beverages,East,42,80,3360
+2025-02-16,Tea,Beverages,East,127,80,10160
+2025-01-01,Rice,Groceries,West,248,50,12400
+2024-04-20,Oil,Groceries,South,163,150,24450
+2025-08-06,Rice,Groceries,West,24,50,1200
+2025-05-29,Rice,Groceries,West,123,50,6150
+2025-04-27,Oil,Groceries,South,236,150,35400
+2024-01-10,Shampoo,Personal Care,West,65,120,7800
+2024-08-18,Biscuits,Snacks,East,85,20,1700
+2024-04-21,Shampoo,Personal Care,North,183,120,21960
+2025-08-20,Oil,Groceries,South,77,150,11550
+2025-07-19,Soap,Personal Care,North,225,35,7875
+2024-01-14,Rice,Groceries,South,200,50,10000
+2025-01-11,Soap,Personal Care,East,163,35,5705
+2024-03-10,Biscuits,Snacks,North,205,20,4100
+2024-05-11,Shampoo,Personal Care,West,39,120,4680
+2025-06-19,Tea,Beverages,East,173,80,13840
+2025-04-13,Tea,Beverages,West,122,80,9760
+2025-02-08,Oil,Groceries,South,193,150,28950
+2024-07-06,Rice,Groceries,North,39,50,1950
+2024-09-29,Soap,Personal Care,North,33,35,1155
+2025-05-29,Shampoo,Personal Care,West,205,120,24600
+2024-02-24,Soap,Personal Care,West,139,35,4865
+2025-06-19,Oil,Groceries,South,101,150,15150
+2024-06-07,Soap,Personal Care,West,166,35,5810
+2024-11-14,Tea,Beverages,East,228,80,18240
+2025-10-25,Shampoo,Personal Care,West,66,120,7920
+2024-11-09,Tea,Beverages,North,240,80,19200
+2025-12-04,Biscuits,Snacks,West,259,20,5180
+2024-12-15,Rice,Groceries,East,329,50,16450
+2024-05-25,Soap,Personal Care,North,239,35,8365
+2024-10-29,Biscuits,Snacks,North,184,20,3680
+2024-06-09,Rice,Groceries,South,23,50,1150
+2025-10-21,Biscuits,Snacks,East,292,20,5840
+2025-07-12,Tea,Beverages,West,94,80,7520
+2024-05-16,Oil,Groceries,West,88,150,13200
+2025-05-19,Soap,Personal Care,North,157,35,5495
+2024-02-19,Biscuits,Snacks,North,126,20,2520
+2025-09-16,Tea,Beverages,South,137,80,10960
+2025-12-10,Rice,Groceries,East,172,50,8600
+2025-07-16,Shampoo,Personal Care,East,189,120,22680
+2025-06-30,Tea,Beverages,South,88,80,7040
+2024-12-14,Shampoo,Personal Care,West,91,120,10920
+2024-03-14,Shampoo,Personal Care,West,89,120,10680
+2025-08-24,Soap,Personal Care,South,58,35,2030
+2025-10-02,Rice,Groceries,West,120,50,6000
+2024-06-30,Tea,Beverages,West,127,80,10160
+2024-07-06,Rice,Groceries,East,103,50,5150
+2025-10-25,Rice,Groceries,West,313,50,15650
+2025-02-11,Soap,Personal Care,South,177,35,6195
+2024-12-07,Soap,Personal Care,East,245,35,8575
+2024-08-07,Tea,Beverages,West,157,80,12560
+2025-02-03,Tea,Beverages,East,125,80,10000
+2025-12-29,Shampoo,Personal Care,South,85,120,10200
+2024-08-15,Biscuits,Snacks,West,101,20,2020
+2024-09-06,Biscuits,Snacks,North,40,20,800
+2024-07-14,Oil,Groceries,North,238,150,35700
+2025-06-02,Tea,Beverages,East,162,80,12960
+2025-11-02,Biscuits,Snacks,West,317,20,6340
+2025-10-16,Shampoo,Personal Care,South,233,120,27960
+2025-05-06,Tea,Beverages,North,184,80,14720
+2024-11-09,Shampoo,Personal Care,South,118,120,14160
+2024-05-10,Oil,Groceries,North,235,150,35250
+2024-10-31,Biscuits,Snacks,East,145,20,2900
+2025-01-18,Soap,Personal Care,North,208,35,7280
+2025-02-28,Rice,Groceries,South,136,50,6800
+2025-12-08,Oil,Groceries,North,121,150,18150
+2025-08-20,Rice,Groceries,North,171,50,8550
+2025-07-26,Shampoo,Personal Care,South,47,120,5640
+2024-02-12,Rice,Groceries,East,105,50,5250
+2024-06-25,Rice,Groceries,South,217,50,10850
+2025-05-08,Tea,Beverages,South,84,80,6720
+2025-05-31,Oil,Groceries,South,131,150,19650
+2024-02-26,Oil,Groceries,South,117,150,17550
+2024-05-23,Biscuits,Snacks,North,186,20,3720
+2024-03-26,Soap,Personal Care,West,187,35,6545
+2024-10-20,Soap,Personal Care,East,211,35,7385
+2025-09-02,Biscuits,Snacks,East,68,20,1360
+2024-02-01,Shampoo,Personal Care,West,173,120,20760
+2025-01-17,Soap,Personal Care,South,135,35,4725
+2024-08-01,Shampoo,Personal Care,East,233,120,27960
+2025-09-19,Soap,Personal Care,South,174,35,6090
+2025-01-15,Rice,Groceries,West,77,50,3850
+2024-01-26,Rice,Groceries,East,85,50,4250
+2024-09-10,Biscuits,Snacks,West,63,20,1260
+2024-04-06,Oil,Groceries,West,246,150,36900
+2025-11-09,Soap,Personal Care,East,145,35,5075
+2025-01-13,Oil,Groceries,East,166,150,24900
+2025-12-09,Biscuits,Snacks,East,41,20,820
+2025-08-08,Soap,Personal Care,West,60,35,2100
+2024-06-12,Shampoo,Personal Care,North,91,120,10920
+2025-07-20,Rice,Groceries,East,162,50,8100
+2024-08-25,Oil,Groceries,South,79,150,11850
+2025-04-12,Tea,Beverages,West,149,80,11920
+2025-01-21,Shampoo,Personal Care,East,46,120,5520
+2025-09-17,Biscuits,Snacks,West,249,20,4980
+2024-08-07,Rice,Groceries,East,27,50,1350
+2025-09-04,Soap,Personal Care,West,126,35,4410
+2025-09-04,Soap,Personal Care,South,217,35,7595
+2024-12-31,Tea,Beverages,East,68,80,5440
+2025-10-10,Soap,Personal Care,East,87,35,3045
+2024-01-16,Rice,Groceries,East,128,50,6400
+2025-06-16,Tea,Beverages,North,181,80,14480
+2024-09-16,Soap,Personal Care,South,242,35,8470
+2025-07-24,Biscuits,Snacks,North,44,20,880
+2024-05-10,Rice,Groceries,West,44,50,2200
+2025-10-27,Tea,Beverages,South,205,80,16400
+2024-08-14,Shampoo,Personal Care,West,240,120,28800
+2024-09-21,Soap,Personal Care,South,197,35,6895
+2025-10-07,Biscuits,Snacks,West,257,20,5140
+2025-01-11,Biscuits,Snacks,South,194,20,3880
+2024-12-29,Soap,Personal Care,North,313,35,10955
+2025-12-28,Oil,Groceries,South,202,150,30300
+2025-08-10,Soap,Personal Care,South,237,35,8295
+2024-10-03,Soap,Personal Care,West,319,35,11165
+2024-07-08,Rice,Groceries,North,182,50,9100
+2025-11-22,Oil,Groceries,North,94,150,14100
+2024-12-03,Oil,Groceries,East,275,150,41250
+2024-10-05,Tea,Beverages,North,118,80,9440
+2025-09-11,Biscuits,Snacks,South,34,20,680
+2024-10-15,Soap,Personal Care,North,47,35,1645
+2024-03-06,Biscuits,Snacks,West,175,20,3500
+2024-02-16,Tea,Beverages,North,167,80,13360
+2024-05-03,Rice,Groceries,West,106,50,5300
+2025-10-01,Biscuits,Snacks,West,276,20,5520
+2024-05-22,Shampoo,Personal Care,East,76,120,9120
+2025-09-20,Shampoo,Personal Care,South,161,120,19320
+2025-04-04,Rice,Groceries,East,156,50,7800
+2024-07-25,Oil,Groceries,East,244,150,36600
+2025-10-07,Biscuits,Snacks,East,229,20,4580
+2025-03-18,Biscuits,Snacks,South,139,20,2780
+2025-07-11,Tea,Beverages,South,119,80,9520
+2025-05-15,Tea,Beverages,East,166,80,13280
+2025-06-25,Tea,Beverages,East,103,80,8240
+2024-10-07,Tea,Beverages,South,163,80,13040
+2025-12-27,Tea,Beverages,West,137,80,10960
+2025-09-13,Biscuits,Snacks,East,189,20,3780
+2024-10-01,Rice,Groceries,West,311,50,15550
+2024-06-21,Tea,Beverages,East,92,80,7360
+2025-09-27,Rice,Groceries,West,38,50,1900
+2025-02-01,Tea,Beverages,North,80,80,6400
+2025-11-06,Rice,Groceries,South,37,50,1850
+2024-11-15,Rice,Groceries,West,95,50,4750
+2024-03-29,Tea,Beverages,East,72,80,5760
+2024-11-29,Tea,Beverages,North,290,80,23200
+2024-03-08,Soap,Personal Care,West,21,35,735
+2025-09-28,Tea,Beverages,South,188,80,15040
+2025-09-23,Shampoo,Personal Care,South,132,120,15840
+2025-03-07,Tea,Beverages,West,54,80,4320
+2025-07-29,Tea,Beverages,South,232,80,18560
+2025-10-22,Shampoo,Personal Care,West,52,120,6240
+2025-11-14,Rice,Groceries,North,297,50,14850
+2025-03-20,Rice,Groceries,West,54,50,2700
+2025-04-26,Rice,Groceries,West,64,50,3200
+2024-12-08,Soap,Personal Care,South,128,35,4480
+2024-06-22,Rice,Groceries,East,45,50,2250
+2025-08-27,Tea,Beverages,West,40,80,3200
+2025-07-03,Soap,Personal Care,North,176,35,6160
+2024-06-27,Soap,Personal Care,East,218,35,7630
+2024-12-13,Soap,Personal Care,West,228,35,7980
+2024-03-16,Shampoo,Personal Care,East,105,120,12600
+2025-05-06,Oil,Groceries,West,181,150,27150
+2024-12-12,Rice,Groceries,North,122,50,6100
+2024-03-27,Tea,Beverages,South,233,80,18640
+2025-10-26,Oil,Groceries,North,108,150,16200
+2024-09-18,Oil,Groceries,East,155,150,23250
+2025-04-11,Soap,Personal Care,South,212,35,7420
+2025-03-16,Shampoo,Personal Care,North,118,120,14160
+2025-02-27,Tea,Beverages,East,195,80,15600
+2025-11-19,Shampoo,Personal Care,North,336,120,40320
+2024-02-18,Tea,Beverages,North,209,80,16720
+2024-05-15,Biscuits,Snacks,West,143,20,2860
+2025-08-24,Shampoo,Personal Care,North,196,120,23520
+2025-12-04,Tea,Beverages,South,170,80,13600
+2025-01-16,Rice,Groceries,North,107,50,5350
+2025-07-02,Rice,Groceries,North,36,50,1800
+2025-07-24,Rice,Groceries,East,160,50,8000
+2025-12-04,Biscuits,Snacks,South,224,20,4480
+2024-11-28,Tea,Beverages,North,27,80,2160
+2024-06-16,Soap,Personal Care,East,95,35,3325
+2025-08-06,Shampoo,Personal Care,North,128,120,15360
+2024-09-24,Shampoo,Personal Care,West,180,120,21600
+2024-10-27,Oil,Groceries,East,322,150,48300
+2024-09-06,Shampoo,Personal Care,West,172,120,20640
+2024-06-22,Tea,Beverages,North,194,80,15520
+2025-12-27,Rice,Groceries,East,139,50,6950
+2025-10-19,Oil,Groceries,West,325,150,48750
+2025-11-03,Soap,Personal Care,South,334,35,11690
+2025-10-20,Soap,Personal Care,West,139,35,4865
+2024-04-22,Rice,Groceries,West,141,50,7050
+2025-10-16,Rice,Groceries,East,28,50,1400
+2024-04-14,Oil,Groceries,South,70,150,10500
+2024-09-22,Tea,Beverages,South,70,80,5600
+2024-04-27,Rice,Groceries,North,58,50,2900
+2025-06-23,Biscuits,Snacks,West,217,20,4340
+2025-10-28,Shampoo,Personal Care,South,151,120,18120
+2025-11-08,Biscuits,Snacks,West,152,20,3040
+2024-10-22,Oil,Groceries,North,253,150,37950
+2024-09-24,Biscuits,Snacks,East,84,20,1680
+2024-11-06,Shampoo,Personal Care,East,319,120,38280
+2024-12-22,Shampoo,Personal Care,South,91,120,10920
+2024-05-06,Rice,Groceries,East,171,50,8550
+2025-05-19,Tea,Beverages,West,40,80,3200
+2025-03-13,Biscuits,Snacks,South,183,20,3660
+2025-09-02,Shampoo,Personal Care,East,92,120,11040
+2025-09-25,Tea,Beverages,West,127,80,10160
+2025-03-26,Biscuits,Snacks,West,191,20,3820
+2024-02-10,Biscuits,Snacks,West,179,20,3580
+2024-04-27,Soap,Personal Care,West,180,35,6300
+2025-11-09,Oil,Groceries,West,236,150,35400
+2024-01-07,Soap,Personal Care,North,75,35,2625
+2024-07-11,Soap,Personal Care,East,176,35,6160
+2024-07-20,Soap,Personal Care,South,239,35,8365
+2025-02-22,Biscuits,Snacks,East,242,20,4840
+2025-04-19,Tea,Beverages,East,68,80,5440
+2025-07-29,Shampoo,Personal Care,West,181,120,21720
+2025-11-18,Soap,Personal Care,West,301,35,10535
+2025-04-30,Rice,Groceries,East,151,50,7550
+2025-09-16,Shampoo,Personal Care,South,88,120,10560
+2025-01-10,Biscuits,Snacks,East,94,20,1880
+2025-07-10,Soap,Personal Care,South,174,35,6090
+2025-03-05,Tea,Beverages,East,211,80,16880
+2024-08-21,Biscuits,Snacks,South,25,20,500
+2024-05-04,Shampoo,Personal Care,South,189,120,22680
+2025-04-29,Oil,Groceries,North,56,150,8400
