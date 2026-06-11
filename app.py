@@ -3,7 +3,6 @@ import streamlit as st
 import numpy as np
 from sklearn.linear_model import LinearRegression
 from sklearn.metrics import r2_score
-import google.generativeai as genai
 from dotenv import load_dotenv
 import os
 st.markdown("""
