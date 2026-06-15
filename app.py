@@ -91,141 +91,189 @@ if uploaded_file is not None:
         )
         column_mapping[selected]=col
      if st.button("✅ Applying the mapping"):
-        df=df.rename(columns=column_mapping)
-        st.success("✅ column mapping successfull, Please go to KPI Dashboard")
-     # Sample template download
-     sample_data = pd.DataFrame({
-     'Date': ['2024-01-01', '2024-01-02'],
-     'Product': ['Laptop', 'Mobile Phone'],
-     'Category': ['Electronics', 'Electronics'],
-     'Region': ['North', 'South'],
-     'Units_Sold': [5, 3],
-     'Price_Per_Unit': [45000, 15000],
-     'Revenue': [225000, 45000]
-     })
+         df=df.rename(columns=column_mapping)
+         st.success("✅ column mapping successfull, Please go to KPI Dashboard")
+         # Sample template download
+         sample_data = pd.DataFrame({
+         'Date': ['2024-01-01', '2024-01-02'],
+         'Product': ['Laptop', 'Mobile Phone'],
+         'Category': ['Electronics', 'Electronics'],
+         'Region': ['North', 'South'],
+         'Units_Sold': [5, 3],
+         'Price_Per_Unit': [45000, 15000],
+         'Revenue': [225000, 45000]
+         })
 
-     csv_template = sample_data.to_csv(index=False)
+         csv_template = sample_data.to_csv(index=False)
 
-     st.download_button(
-     label="📥 Download Sample Template",
-     data=csv_template,
-     file_name="sample_sales_template.csv",
-     mime="text/csv"
-     )
+         st.download_button(
+         label="📥 Download Sample Template",
+         data=csv_template,
+         file_name="sample_sales_template.csv",
+         mime="text/csv"
+         )
     else:
-     if page == "📊 KPI Dashboard":
-        st.title("📊 KPI Dashboard")
-        st.divider()
-        st.subheader("📝DATA OVERVIEW")
-        col1,col2,col3=st.columns(3)
-        col1.metric("Total Records",len(df))
-        col2.metric("Total product",df['Product'].nunique())
-        col3.metric("Total Regions",df['Region'].nunique())
+        if page == "📊 KPI Dashboard":
+          st.title("📊 KPI Dashboard")
+          st.divider()
+          st.subheader("📝DATA OVERVIEW")
+          col1,col2,col3=st.columns(3)
+          col1.metric("Total Records",len(df))
+          col2.metric("Total product",df['Product'].nunique())
+          col3.metric("Total Regions",df['Region'].nunique())
        
-        df['Date'] = pd.to_datetime(df['Date'])
+          df['Date'] = pd.to_datetime(df['Date'])
 
-        total_revenue=df['Revenue'].sum()
-        total_unitsold=df['Units_Sold'].sum()
-        best_sellingproduct=df.groupby('Product')['Revenue'].sum().idxmax()
-        lowest_sellingproduct=df.groupby('Product')['Revenue'].sum().idxmin()
-        best_region=df.groupby('Region')['Revenue'].sum().idxmax()
-        st.divider()
+          total_revenue=df['Revenue'].sum()
+          total_unitsold=df['Units_Sold'].sum()
+          best_sellingproduct=df.groupby('Product')['Revenue'].sum().idxmax()
+          lowest_sellingproduct=df.groupby('Product')['Revenue'].sum().idxmin()
+          best_region=df.groupby('Region')['Revenue'].sum().idxmax()
+          st.divider()
 
        
-        st.subheader("📈KEY PERFORMANCE INDICATOR")
-        col1, col2, col3 = st.columns(3)
-        col1.metric("💰 Total Revenue", f"₹{total_revenue:,}")
-        col2.metric("📦 Total Units Sold", f"{total_unitsold:,}")
-        col3.metric("🏆 Best Product", best_sellingproduct)
+          st.subheader("📈KEY PERFORMANCE INDICATOR")
+          col1, col2, col3 = st.columns(3)
+          col1.metric("💰 Total Revenue", f"₹{total_revenue:,}")
+          col2.metric("📦 Total Units Sold", f"{total_unitsold:,}")
+          col3.metric("🏆 Best Product", best_sellingproduct)
 
 
-        col4, col5 = st.columns(2)
-        col4.metric("👎 Lowest Product", lowest_sellingproduct)
-        col5.metric("🌍 Best Region", best_region)
+          col4, col5 = st.columns(2)
+          col4.metric("👎 Lowest Product", lowest_sellingproduct)
+          col5.metric("🌍 Best Region", best_region)
 
-        st.divider()
-        st.subheader("📈MONTHLY REVENUE TREND")
-        df['Month']=df['Date'].dt.to_period('M').astype(str)
+          st.divider()
+          st.subheader("📈MONTHLY REVENUE TREND")
+          df['Month']=df['Date'].dt.to_period('M').astype(str)
 
-        monthly_revenue=df.groupby('Month')['Revenue'].sum()
-        st.line_chart(monthly_revenue)
+          monthly_revenue=df.groupby('Month')['Revenue'].sum()
+          st.line_chart(monthly_revenue)
 
-        st.divider()
-        st.subheader("📈 REVENUE BY CATEGORY TREND")
-        category_revenue=df.groupby('Category')['Revenue'].sum()
-        st.bar_chart(category_revenue)
+          st.divider()
+          st.subheader("📈 REVENUE BY CATEGORY TREND")
+          category_revenue=df.groupby('Category')['Revenue'].sum()
+          st.bar_chart(category_revenue)
 
-        st.divider()
-        st.subheader("🏆TOP 5 BEST PRODUCTS")
-        best_topproduct=df.groupby('Product')['Revenue'].sum().sort_values(ascending=False).head(5)
-        st.bar_chart(best_topproduct)
+          st.divider()
+          st.subheader("🏆TOP 5 BEST PRODUCTS")
+          best_topproduct=df.groupby('Product')['Revenue'].sum().sort_values(ascending=False).head(5)
+          st.bar_chart(best_topproduct)
 
-        st.divider()
-        st.subheader("🌏REVENUE BY REGION")
-        region_product=df.groupby('Region')['Revenue'].sum()
-        st.bar_chart(region_product)
+          st.divider()
+          st.subheader("🌏REVENUE BY REGION")
+          region_product=df.groupby('Region')['Revenue'].sum()
+          st.bar_chart(region_product)
+          st.divider()
+          st.subheader("📊 Power BI Integration")
 
-     elif page =="📈 Sales Forecasting":
-        st.title("📈 SALES FORECASTING")
-        st.divider()
-        df['Date']=pd.to_datetime(df['Date'])
-        df['Month']=df['Date'].dt.to_period('M').astype(str)
-        monthly_revenues=df.groupby('Month')['Revenue'].sum().reset_index()
-        monthly_revenues['monthly_numbers']=range(1,len(monthly_revenues)+1)
+          col1, col2 = st.columns(2)
 
-        x=monthly_revenues[['monthly_numbers']]
-        y=monthly_revenues['Revenue']
+
+          with col1:
+             st.markdown("**Step 1 — Export Your Data**")
+             export_df = df.copy()
+             export_df['Month'] = pd.to_datetime(export_df['Date']).dt.to_period('M').astype(str)
+             export_df['Year'] = pd.to_datetime(export_df['Date']).dt.year
+             export_df['Quarter'] = pd.to_datetime(export_df['Date']).dt.quarter.apply(lambda x: f"Q{x}")
+             export_df['Day_of_Week'] = pd.to_datetime(export_df['Date']).dt.day_name()
+
+             csv_export = export_df.to_csv(index=False)
+
+             st.download_button(
+             label="📥 Export Data for Power BI",
+              data=csv_export,
+             file_name="powerbi_ready_data.csv",
+             mime="text/csv"
+             )
+             st.caption("Downloads your client data in Power BI ready format")
+
+
+             with col2:
+                 st.markdown("**Step 2 — Download Dashboard Template**")
+                 try:
+                  with open("sales_power_aii.pbit", "rb") as f:
+                   pbit_data = f.read()
+
+                  st.download_button(
+                  label="📊 Download Power BI Template",
+                  data=pbit_data,
+                  file_name="sales_power_aii.pbit",
+                  mime="application/octet-stream"
+                  )
+                  st.caption("Opens with all charts ready — just connect your data")
+
+                 except:
+                  st.warning("⚠️ Template file not found in project folder.")
+
+                 st.info("""
+                   💡 How to use:
+                    1. Click Export Data → Downloads your client CSV
+                    2. Click Download Template → Opens Power BI with all charts ready
+                    3. In Power BI → Transform Data → Data Source Settings → Change to your downloaded CSV
+                    4. All charts update with client data automatically!
+                    """)
+        elif page =="📈 Sales Forecasting":
+         st.title("📈 SALES FORECASTING")
+         st.divider()
+         df['Date']=pd.to_datetime(df['Date'])
+         df['Month']=df['Date'].dt.to_period('M').astype(str)
+         monthly_revenues=df.groupby('Month')['Revenue'].sum().reset_index()
+         monthly_revenues['monthly_numbers']=range(1,len(monthly_revenues)+1)
+
+         x=monthly_revenues[['monthly_numbers']]
+         y=monthly_revenues['Revenue']
         
-        model=LinearRegression()
-        model.fit(x,y)
+         model=LinearRegression()
+         model.fit(x,y)
 
-        last_month= monthly_revenues['monthly_numbers'].max()
-        future_month=np.array(range(last_month+1,last_month+7)).reshape(-1,1)
-        future_revenue=model.predict(future_month)
+         last_month= monthly_revenues['monthly_numbers'].max()
+         future_month=np.array(range(last_month+1,last_month+7)).reshape(-1,1)
+         future_revenue=model.predict(future_month)
 
-        st.subheader("🔮Next 6 Month prediction")
-        future_df=pd.DataFrame({
+         st.subheader("🔮Next 6 Month prediction")
+         future_df=pd.DataFrame({
            'Month':[f"Future month{i}" for i in range(1,7)],
            'Predicted value':future_revenue.astype(int)
-        })
-        st.dataframe(future_df)
-        st.bar_chart(future_df.set_index('Month'))
+         })
+         st.dataframe(future_df)
+         st.bar_chart(future_df.set_index('Month'))
 
-        st.subheader("📊 Actual vs Forecasted Revenue")
+         st.subheader("📊 Actual vs Forecasted Revenue")
 
-       # Actual data
-        actual_chart = monthly_revenues[['Month', 'Revenue']].copy()
-        actual_chart.columns = ['Month', 'Actual Revenue']
-        actual_chart = actual_chart.set_index('Month')
+         # Actual data
+         actual_chart = monthly_revenues[['Month', 'Revenue']].copy()
+         actual_chart.columns = ['Month', 'Actual Revenue']
+         actual_chart = actual_chart.set_index('Month')
 
-        # Future data
-        future_chart = pd.DataFrame({
-        'Month': [f"Future {i}" for i in range(1, 7)],
-        'Forecasted Revenue': future_revenue.astype(int)
-        })
-        future_chart = future_chart.set_index('Month')
-
-
-        st.line_chart(actual_chart)
-        st.line_chart(future_chart)
-
-        y_predicted = model.predict(x)
-        confidence = r2_score(y, y_predicted)
+         # Future data
+         future_chart = pd.DataFrame({
+         'Month': [f"Future {i}" for i in range(1, 7)],
+         'Forecasted Revenue': future_revenue.astype(int)
+         })
+         future_chart = future_chart.set_index('Month')
 
 
-        st.subheader("🎯 Forecast Confidence")
+         st.line_chart(actual_chart)
+         st.line_chart(future_chart)
 
-        if confidence >= 0.9:
-         st.success(f"✅ Excellent Confidence — {confidence:.0%}")
-        elif confidence >= 0.7:
-         st.warning(f"🟡 Good Confidence — {confidence:.0%}")
-        elif confidence >= 0.5:
-         st.warning(f"🟠 Moderate Confidence — {confidence:.0%}")
-        else:
-         st.error(f"🔴 Low Confidence — {confidence:.0%}")
+         y_predicted = model.predict(x)
+         confidence = r2_score(y, y_predicted)
+
+
+         st.subheader("🎯 Forecast Confidence")
+
+         if confidence >= 0.9:
+          st.success(f"✅ Excellent Confidence — {confidence:.0%}")
+         elif confidence >= 0.7:
+          st.warning(f"🟡 Good Confidence — {confidence:.0%}")
+         elif confidence >= 0.5:
+          st.warning(f"🟠 Moderate Confidence — {confidence:.0%}")
+         else:
+          st.error(f"🔴 Low Confidence — {confidence:.0%}")
          st.info("💡 Low confidence means sales follow seasonal patterns. A seasonal forecasting model would improve accuracy.")
     
-     elif page == "🤖 AI Insights":
+        elif page == "🤖 AI Insights":
          st.title("🤖 AI Insights")
          st.divider()
 
@@ -325,7 +373,7 @@ if uploaded_file is not None:
             st.subheader("🚀 Action Plan for Next Month")
             st.success(r5.choices[0].message.content)
 
-     elif page == "⚠️ Risk Alerts":
+        elif page == "⚠️ Risk Alerts":
          st.title("⚠️ Risk Alerts")
          st.divider()
 
@@ -414,7 +462,7 @@ if uploaded_file is not None:
                 st.divider()
                 st.subheader("🤖 AI Risk Analysis and Recommendations")
                 st.info(ai_analysis)
-     elif page == "📦 Inventory":
+        elif page == "📦 Inventory":
          st.title("📦 Inventory Recommendations")
          st.divider()
 
@@ -486,7 +534,7 @@ if uploaded_file is not None:
             st.divider()
             st.subheader("🤖 AI Inventory Recommendations")
             st.info(ai_inventory)
-     elif page == "💬 Q&A":
+        elif page == "💬 Q&A":
          st.title("💬 Ask Your Data")
          st.divider()
 
@@ -534,3 +582,5 @@ if uploaded_file is not None:
             )
             answer = response.choices[0].message.content
             st.success(answer)
+else:
+    st.info("👆 Please upload a CSV file to get started.")            
